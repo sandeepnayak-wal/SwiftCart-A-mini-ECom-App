@@ -1,0 +1,767 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1C5E251A61FA9695B2C989BC11E4540C /* Pods-SwiftCartTests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 08A3A0D0758A9A8C493051D0A0BDE4E8 /* Pods-SwiftCartTests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		46469FFA8999FC3BD83C9CA141FB51CE /* Pods-SwiftCart-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 64286E8C8CECEF0637E9EEB6F73E9C7E /* Pods-SwiftCart-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		48B3B37658C40784DE1E316EBD0626E3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		6CD4C97C95023A258DA7F352A9647778 /* Pods-SwiftCart-SwiftCartUITests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 4B8D25D5BBB46061AD68555843BD33F6 /* Pods-SwiftCart-SwiftCartUITests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		94F85FD0AADC6C330146CB00E3ED05E5 /* Pods-SwiftCartTests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 96C40579344C08C492B8D1D0B3602852 /* Pods-SwiftCartTests-dummy.m */; };
+		9B00028BDA6FD5ADBD706D4996F5DB58 /* Pods-SwiftCart-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3531D28EF270C61BE03BBC9A97F2EDCE /* Pods-SwiftCart-dummy.m */; };
+		B306E2249778D2C82641920DBF7D3934 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		D7373D530384B061966AD7278A13C950 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		F595958C723E8EB3AFB70C7D5E704F21 /* Pods-SwiftCart-SwiftCartUITests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 492FE304EE3EA7EB2ACF59035381DBD0 /* Pods-SwiftCart-SwiftCartUITests-dummy.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0116924481D3967C5BC9A6B29F657B0D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D0E3F1E38865205BF2B0F7E18CD7BEBF;
+			remoteInfo = "Pods-SwiftCart";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		08A3A0D0758A9A8C493051D0A0BDE4E8 /* Pods-SwiftCartTests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SwiftCartTests-umbrella.h"; sourceTree = "<group>"; };
+		0A8B58C11E4814A891EF801D82C6FFBA /* Pods-SwiftCart.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SwiftCart.modulemap"; sourceTree = "<group>"; };
+		2759CE9C9212DE2EF7ABD04FDBD78A0E /* Pods-SwiftCartTests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftCartTests-acknowledgements.plist"; sourceTree = "<group>"; };
+		3531D28EF270C61BE03BBC9A97F2EDCE /* Pods-SwiftCart-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SwiftCart-dummy.m"; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		41D04CB7D11BFCA80102F4E252DBA3F1 /* Pods-SwiftCart-SwiftCartUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftCart-SwiftCartUITests.release.xcconfig"; sourceTree = "<group>"; };
+		492FE304EE3EA7EB2ACF59035381DBD0 /* Pods-SwiftCart-SwiftCartUITests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SwiftCart-SwiftCartUITests-dummy.m"; sourceTree = "<group>"; };
+		4B8D25D5BBB46061AD68555843BD33F6 /* Pods-SwiftCart-SwiftCartUITests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SwiftCart-SwiftCartUITests-umbrella.h"; sourceTree = "<group>"; };
+		59E1708D9C0AD78DE1C7E42B83A21B9F /* Pods-SwiftCart.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftCart.debug.xcconfig"; sourceTree = "<group>"; };
+		5CC5C18E9CCB2515CE95C6DB56E484B9 /* Pods-SwiftCart-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SwiftCart-acknowledgements.markdown"; sourceTree = "<group>"; };
+		5CED70E48E517EF3FC2E6433500F6066 /* Pods_SwiftCartTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftCartTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		625ADB80B7BA8D53BE4F2F7F5D21DD7B /* Pods-SwiftCart-SwiftCartUITests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SwiftCart-SwiftCartUITests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		64286E8C8CECEF0637E9EEB6F73E9C7E /* Pods-SwiftCart-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-SwiftCart-umbrella.h"; sourceTree = "<group>"; };
+		661257B9C3D676E17407ECBF258D2BEA /* Pods-SwiftCartTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftCartTests.release.xcconfig"; sourceTree = "<group>"; };
+		6C1C80AB8470351D1738990062E57FDB /* Pods-SwiftCartTests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-SwiftCartTests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		7D00A0C39FF8D59DE2AC7CED72C90FB1 /* Pods-SwiftCart-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftCart-acknowledgements.plist"; sourceTree = "<group>"; };
+		8AFBF3CE77CCF987D65581E9E6824561 /* Pods-SwiftCart-SwiftCartUITests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftCart-SwiftCartUITests-acknowledgements.plist"; sourceTree = "<group>"; };
+		96C40579344C08C492B8D1D0B3602852 /* Pods-SwiftCartTests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-SwiftCartTests-dummy.m"; sourceTree = "<group>"; };
+		971C795E7A67756CADD563CD262A071B /* Pods-SwiftCartTests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftCartTests-Info.plist"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A9D176EECEE16F01C73D8B032F321A26 /* Pods-SwiftCart-SwiftCartUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftCart-SwiftCartUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		AA27CC07481530EAB706C070F1DC413F /* Pods-SwiftCartTests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SwiftCartTests.modulemap"; sourceTree = "<group>"; };
+		AD27B6F09258416B08475EFC67261125 /* Pods-SwiftCart-SwiftCartUITests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-SwiftCart-SwiftCartUITests.modulemap"; sourceTree = "<group>"; };
+		B158C7E25FE1480BFC064CC6EC4B55BB /* Pods_SwiftCart.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftCart.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B899416EF182A73D227AFE5728D59955 /* Pods-SwiftCart-SwiftCartUITests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftCart-SwiftCartUITests-Info.plist"; sourceTree = "<group>"; };
+		C7BD4F5160AB81CE84487D7700CA7AB3 /* Pods_SwiftCart_SwiftCartUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftCart_SwiftCartUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CBBC7B338827336BD0F8681E852B2CB3 /* Pods-SwiftCart.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftCart.release.xcconfig"; sourceTree = "<group>"; };
+		DB1A970451B1CE1FDFD03AAEDDCEE7E7 /* Pods-SwiftCart-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-SwiftCart-Info.plist"; sourceTree = "<group>"; };
+		DD25C9CD866DABD8669E8C225A04509C /* Pods-SwiftCartTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-SwiftCartTests.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6E06AD80A4F127EE7B34742B7EC9406E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				48B3B37658C40784DE1E316EBD0626E3 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D4785B7045FDA43D8319DD642E52990A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B306E2249778D2C82641920DBF7D3934 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED5330A719B1EC3BFD6EF93C37D1CFB3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7373D530384B061966AD7278A13C950 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		020A621E8EA258CDCB9F5F722AB9C7BC /* Pods-SwiftCart-SwiftCartUITests */ = {
+			isa = PBXGroup;
+			children = (
+				AD27B6F09258416B08475EFC67261125 /* Pods-SwiftCart-SwiftCartUITests.modulemap */,
+				625ADB80B7BA8D53BE4F2F7F5D21DD7B /* Pods-SwiftCart-SwiftCartUITests-acknowledgements.markdown */,
+				8AFBF3CE77CCF987D65581E9E6824561 /* Pods-SwiftCart-SwiftCartUITests-acknowledgements.plist */,
+				492FE304EE3EA7EB2ACF59035381DBD0 /* Pods-SwiftCart-SwiftCartUITests-dummy.m */,
+				B899416EF182A73D227AFE5728D59955 /* Pods-SwiftCart-SwiftCartUITests-Info.plist */,
+				4B8D25D5BBB46061AD68555843BD33F6 /* Pods-SwiftCart-SwiftCartUITests-umbrella.h */,
+				A9D176EECEE16F01C73D8B032F321A26 /* Pods-SwiftCart-SwiftCartUITests.debug.xcconfig */,
+				41D04CB7D11BFCA80102F4E252DBA3F1 /* Pods-SwiftCart-SwiftCartUITests.release.xcconfig */,
+			);
+			name = "Pods-SwiftCart-SwiftCartUITests";
+			path = "Target Support Files/Pods-SwiftCart-SwiftCartUITests";
+			sourceTree = "<group>";
+		};
+		197BA590605DF68B29DCF1A6E91330DC /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				520CB0F48054D583949B986C27FDDF5D /* Pods-SwiftCart */,
+				020A621E8EA258CDCB9F5F722AB9C7BC /* Pods-SwiftCart-SwiftCartUITests */,
+				721689F5CF5373F1DF37B033AE67A6C9 /* Pods-SwiftCartTests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		3EB1313C9D75D7A91C71EE83F925080F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B158C7E25FE1480BFC064CC6EC4B55BB /* Pods_SwiftCart.framework */,
+				C7BD4F5160AB81CE84487D7700CA7AB3 /* Pods_SwiftCart_SwiftCartUITests.framework */,
+				5CED70E48E517EF3FC2E6433500F6066 /* Pods_SwiftCartTests.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		520CB0F48054D583949B986C27FDDF5D /* Pods-SwiftCart */ = {
+			isa = PBXGroup;
+			children = (
+				0A8B58C11E4814A891EF801D82C6FFBA /* Pods-SwiftCart.modulemap */,
+				5CC5C18E9CCB2515CE95C6DB56E484B9 /* Pods-SwiftCart-acknowledgements.markdown */,
+				7D00A0C39FF8D59DE2AC7CED72C90FB1 /* Pods-SwiftCart-acknowledgements.plist */,
+				3531D28EF270C61BE03BBC9A97F2EDCE /* Pods-SwiftCart-dummy.m */,
+				DB1A970451B1CE1FDFD03AAEDDCEE7E7 /* Pods-SwiftCart-Info.plist */,
+				64286E8C8CECEF0637E9EEB6F73E9C7E /* Pods-SwiftCart-umbrella.h */,
+				59E1708D9C0AD78DE1C7E42B83A21B9F /* Pods-SwiftCart.debug.xcconfig */,
+				CBBC7B338827336BD0F8681E852B2CB3 /* Pods-SwiftCart.release.xcconfig */,
+			);
+			name = "Pods-SwiftCart";
+			path = "Target Support Files/Pods-SwiftCart";
+			sourceTree = "<group>";
+		};
+		721689F5CF5373F1DF37B033AE67A6C9 /* Pods-SwiftCartTests */ = {
+			isa = PBXGroup;
+			children = (
+				AA27CC07481530EAB706C070F1DC413F /* Pods-SwiftCartTests.modulemap */,
+				6C1C80AB8470351D1738990062E57FDB /* Pods-SwiftCartTests-acknowledgements.markdown */,
+				2759CE9C9212DE2EF7ABD04FDBD78A0E /* Pods-SwiftCartTests-acknowledgements.plist */,
+				96C40579344C08C492B8D1D0B3602852 /* Pods-SwiftCartTests-dummy.m */,
+				971C795E7A67756CADD563CD262A071B /* Pods-SwiftCartTests-Info.plist */,
+				08A3A0D0758A9A8C493051D0A0BDE4E8 /* Pods-SwiftCartTests-umbrella.h */,
+				DD25C9CD866DABD8669E8C225A04509C /* Pods-SwiftCartTests.debug.xcconfig */,
+				661257B9C3D676E17407ECBF258D2BEA /* Pods-SwiftCartTests.release.xcconfig */,
+			);
+			name = "Pods-SwiftCartTests";
+			path = "Target Support Files/Pods-SwiftCartTests";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				3EB1313C9D75D7A91C71EE83F925080F /* Products */,
+				197BA590605DF68B29DCF1A6E91330DC /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		17F64D8E67258F51AC089E114864D8E2 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6CD4C97C95023A258DA7F352A9647778 /* Pods-SwiftCart-SwiftCartUITests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BB73DDA8170BC385F8F0CFE18176EC9 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46469FFA8999FC3BD83C9CA141FB51CE /* Pods-SwiftCart-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		97B31679546F5EA52208787D46FEC5FF /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C5E251A61FA9695B2C989BC11E4540C /* Pods-SwiftCartTests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		3A840F6DE79CE00953661A6445F45F81 /* Pods-SwiftCart-SwiftCartUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9BE002E11736AA61199C24E59F3D7B1E /* Build configuration list for PBXNativeTarget "Pods-SwiftCart-SwiftCartUITests" */;
+			buildPhases = (
+				17F64D8E67258F51AC089E114864D8E2 /* Headers */,
+				A76E8129C5969D5C023260C796C69F76 /* Sources */,
+				D4785B7045FDA43D8319DD642E52990A /* Frameworks */,
+				C516D21B5338CB4C371B9ACE04A8EB09 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-SwiftCart-SwiftCartUITests";
+			productName = Pods_SwiftCart_SwiftCartUITests;
+			productReference = C7BD4F5160AB81CE84487D7700CA7AB3 /* Pods_SwiftCart_SwiftCartUITests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		3B36883173F4BC83A2DF6DBA0AFC6A32 /* Pods-SwiftCartTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 216C1F6703570F8F4267C078573FBE2A /* Build configuration list for PBXNativeTarget "Pods-SwiftCartTests" */;
+			buildPhases = (
+				97B31679546F5EA52208787D46FEC5FF /* Headers */,
+				A015E5EC53F077DDB7AF6F827FB27434 /* Sources */,
+				ED5330A719B1EC3BFD6EF93C37D1CFB3 /* Frameworks */,
+				4389252C2FF0F71861F504D6B4BB5C5C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				23D20517423BA8ADEB6BC35630A0BD7A /* PBXTargetDependency */,
+			);
+			name = "Pods-SwiftCartTests";
+			productName = Pods_SwiftCartTests;
+			productReference = 5CED70E48E517EF3FC2E6433500F6066 /* Pods_SwiftCartTests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		D0E3F1E38865205BF2B0F7E18CD7BEBF /* Pods-SwiftCart */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1F450E22409C8C8F8F5FB4865883398 /* Build configuration list for PBXNativeTarget "Pods-SwiftCart" */;
+			buildPhases = (
+				8BB73DDA8170BC385F8F0CFE18176EC9 /* Headers */,
+				00668CFD7F15B212F95FD9C8EAAC1DA9 /* Sources */,
+				6E06AD80A4F127EE7B34742B7EC9406E /* Frameworks */,
+				861BB28FA2F5B3CBAAA5A0B1C30D8C97 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pods-SwiftCart";
+			productName = Pods_SwiftCart;
+			productReference = B158C7E25FE1480BFC064CC6EC4B55BB /* Pods_SwiftCart.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 3EB1313C9D75D7A91C71EE83F925080F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D0E3F1E38865205BF2B0F7E18CD7BEBF /* Pods-SwiftCart */,
+				3A840F6DE79CE00953661A6445F45F81 /* Pods-SwiftCart-SwiftCartUITests */,
+				3B36883173F4BC83A2DF6DBA0AFC6A32 /* Pods-SwiftCartTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4389252C2FF0F71861F504D6B4BB5C5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		861BB28FA2F5B3CBAAA5A0B1C30D8C97 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C516D21B5338CB4C371B9ACE04A8EB09 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		00668CFD7F15B212F95FD9C8EAAC1DA9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B00028BDA6FD5ADBD706D4996F5DB58 /* Pods-SwiftCart-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A015E5EC53F077DDB7AF6F827FB27434 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				94F85FD0AADC6C330146CB00E3ED05E5 /* Pods-SwiftCartTests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A76E8129C5969D5C023260C796C69F76 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F595958C723E8EB3AFB70C7D5E704F21 /* Pods-SwiftCart-SwiftCartUITests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		23D20517423BA8ADEB6BC35630A0BD7A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-SwiftCart";
+			target = D0E3F1E38865205BF2B0F7E18CD7BEBF /* Pods-SwiftCart */;
+			targetProxy = 0116924481D3967C5BC9A6B29F657B0D /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		13897C3F566C9C91B4EF73C1217AFAB1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DD25C9CD866DABD8669E8C225A04509C /* Pods-SwiftCartTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SwiftCartTests/Pods-SwiftCartTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SwiftCartTests/Pods-SwiftCartTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		164A1587F7FD6E324318654338F5E40B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 661257B9C3D676E17407ECBF258D2BEA /* Pods-SwiftCartTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SwiftCartTests/Pods-SwiftCartTests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SwiftCartTests/Pods-SwiftCartTests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		2F72CC6E6D8697A51C7A8023800B0559 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 59E1708D9C0AD78DE1C7E42B83A21B9F /* Pods-SwiftCart.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SwiftCart/Pods-SwiftCart-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SwiftCart/Pods-SwiftCart.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		2FD04E6E6E46959E35394ED5B225B604 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A9D176EECEE16F01C73D8B032F321A26 /* Pods-SwiftCart-SwiftCartUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SwiftCart-SwiftCartUITests/Pods-SwiftCart-SwiftCartUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SwiftCart-SwiftCartUITests/Pods-SwiftCart-SwiftCartUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		45950A28BB8908C58D0CD0EBCD6B9378 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CBBC7B338827336BD0F8681E852B2CB3 /* Pods-SwiftCart.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SwiftCart/Pods-SwiftCart-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SwiftCart/Pods-SwiftCart.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		59E8734DA70715406493CA912F854277 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		5A49448602EC1B17D12ADB02D6EE73BD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		F766ED1E2AD0B505073DC8C4958DE13A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 41D04CB7D11BFCA80102F4E252DBA3F1 /* Pods-SwiftCart-SwiftCartUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-SwiftCart-SwiftCartUITests/Pods-SwiftCart-SwiftCartUITests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-SwiftCart-SwiftCartUITests/Pods-SwiftCart-SwiftCartUITests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		216C1F6703570F8F4267C078573FBE2A /* Build configuration list for PBXNativeTarget "Pods-SwiftCartTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13897C3F566C9C91B4EF73C1217AFAB1 /* Debug */,
+				164A1587F7FD6E324318654338F5E40B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				59E8734DA70715406493CA912F854277 /* Debug */,
+				5A49448602EC1B17D12ADB02D6EE73BD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9BE002E11736AA61199C24E59F3D7B1E /* Build configuration list for PBXNativeTarget "Pods-SwiftCart-SwiftCartUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2FD04E6E6E46959E35394ED5B225B604 /* Debug */,
+				F766ED1E2AD0B505073DC8C4958DE13A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F1F450E22409C8C8F8F5FB4865883398 /* Build configuration list for PBXNativeTarget "Pods-SwiftCart" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2F72CC6E6D8697A51C7A8023800B0559 /* Debug */,
+				45950A28BB8908C58D0CD0EBCD6B9378 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

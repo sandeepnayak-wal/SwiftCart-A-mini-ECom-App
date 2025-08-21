@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "iPhone 15 Pro",
+    "price": 1299.99,
+    "imageUrl": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-pro-model-unselect-gallery-2-202409_GEO_US?wid=5120&hei=2880&fmt=webp&qlt=90&.v=aWs5czA5aDFXU0FlMGFGRlpYRXk2UWFRQXQ2R0JQTk5udUZxTkR3ZVlpSlo4cUtOVXZ0VkpGRlBQT0VQc1Qrd0lYUWYrQkRLNitCbE9QRVRqNHErMkE3b3pFWnhZZ2g0M0pRR0pEdHVSRUVBcHpnWTFVemlaeGZzTjFlU3ZMQVhjZEdRU1pKUzFhYUR2UXFULzFGNGpB&traceId=1",
+    "description": "The iPhone 15 Pro is built with aerospace-grade titanium, making it both strong and lightweight. Powered by the A17 Pro chip, it delivers console-level gaming performance and unmatched efficiency. It features a ProMotion display, advanced camera system with 48MP main sensor, and supports USB-C for fast data transfer. Perfect for photography, gaming, and productivity on the go."
+  },
+  {
+    "id": 2,
+    "name": "iPhone 15",
+    "price": 999.00,
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/IPhone_15_Pro.jpeg",
+    "description": "The iPhone 15 features a sleek aluminum design, stunning Super Retina XDR display, and the A16 Bionic chip for lightning-fast performance. With its advanced dual-camera system, you can capture detailed photos in any lighting. The new Dynamic Island keeps you informed with alerts and activities, while all-day battery life ensures you stay connected."
+  },
+  {
+    "id": 3,
+    "name": "iPhone 16 Pro",
+    "price": 1399.99,
+    "imageUrl": "https://www.apple.com/ph/iphone-16-pro/images/overview/product-viewer/iphone-pro/white_titanium__b0s9tw63hs4i_xlarge.jpg",
+    "description": "The iPhone 16 Pro introduces next-gen camera capabilities, including 5x telephoto zoom exclusive to the Pro Max variant. Powered by the A18 Pro chip, it supports AI-driven features for photography, gaming, and multitasking. With an always-on ProMotion display and titanium design, it’s the ultimate iPhone experience."
+  },
+  {
+    "id": 4,
+    "name": "iPhone 16 Plus",
+    "price": 1299.00,
+    "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25626805/DSC08374_alt_3.jpg?quality=90&strip=all&crop=16.65,0,66.7,100&w=2400",
+    "description": "The iPhone 16 Plus combines a large 6.7-inch display with outstanding battery life. Featuring the A18 chip and dual-camera system, it’s designed for those who want a bigger screen and long-lasting performance. With iOS 18 and USB-C support, it’s future-ready."
+  },
+  {
+    "id": 5,
+    "name": "MacBook Air M2",
+    "price": 1499.00,
+    "imageUrl": "https://i5.walmartimages.com/seo/Restored-Apple-2022-MacBook-Air-Laptop-M2-Chip-13-6-Liquid-Retina-Display-8GB-RAM-256GB-SSD-Storage-Processor-8-Core-GPU-Space-Gray-Refurbished_888fec8f-ad0a-4100-a71b-bb0c6d1ce394.e4340ae7e61b33940c9ea7423fd6b67b.jpeg?odnHeight=580&odnWidth=580&odnBg=FFFFFF",
+    "description": "The MacBook Air M2 is thin, light, and incredibly powerful. With the Apple M2 chip, it delivers faster CPU and GPU performance for work and play. The 13.6-inch Liquid Retina display is bright and vibrant, while the all-day battery ensures productivity on the move."
+  },
+  {
+    "id": 6,
+    "name": "MacBook Pro M2 Pro",
+    "price": 1599.00,
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/BmaRhe68dvB32WcHUZebWe.jpg",
+    "description": "The MacBook Pro with M2 Pro chip brings professional-grade performance to demanding workflows. With up to 12-core CPU and 19-core GPU, it handles heavy coding, video editing, and 3D rendering with ease. The stunning Liquid Retina XDR display and long battery life make it perfect for creatives and professionals."
+  },
+  {
+    "id": 7,
+    "name": "MacBook Pro M3 Max",
+    "price": 3499.00,
+    "imageUrl": "https://media.wired.com/photos/672beb2e27df67083633630e/master/w_1600,c_limit/Apple-MacBook-Pro-16-Inch-2024-Front-Open-Reviewer-Photo-SOURCE-Christopher-Null.jpg",
+    "description": "The MacBook Pro M3 Max is Apple’s most powerful laptop yet, featuring up to 16-core CPU and 40-core GPU. Perfect for extreme workflows like machine learning, 8K video editing, and complex simulations. Combined with the best-in-class Liquid Retina XDR display, it’s built for power users."
+  },
+  {
+    "id": 8,
+    "name": "iPad Pro 12.9 M2",
+    "price": 1099.00,
+    "imageUrl": "https://fdn2.gsmarena.com/vv/pics/apple/apple-ipad-pro-12-2020-1.jpg",
+    "description": "The iPad Pro 12.9-inch with M2 chip transforms the tablet experience. With pro-level performance, it runs demanding apps and games effortlessly. The Liquid Retina XDR display delivers breathtaking visuals, and it works seamlessly with Apple Pencil (2nd Gen) and Magic Keyboard."
+  },
+  {
+    "id": 9,
+    "name": "iPad Air M1",
+    "price": 699.00,
+    "imageUrl": "https://cdn.cultofmac.com/wp-content/uploads/2025/03/iPad-Air-M1-Refurb-1020x1156.jpg",
+    "description": "The iPad Air with M1 chip brings laptop-level performance to a sleek and portable design. With a 10.9-inch Liquid Retina display, it’s great for work, creativity, and entertainment. Supports Magic Keyboard and Apple Pencil, making it versatile for students and professionals."
+  },
+  {
+    "id": 10,
+    "name": "iPad Mini 6",
+    "price": 599.00,
+    "imageUrl": "https://m.media-amazon.com/images/I/61yOm9qrcVL.jpg",
+    "description": "The iPad Mini 6 packs incredible power into a small form factor. Featuring the A15 Bionic chip and 8.3-inch Liquid Retina display, it’s perfect for reading, note-taking, and gaming. Lightweight yet powerful, it supports Apple Pencil (2nd Gen) for creativity on the go."
+  },
+  {
+    "id": 11,
+    "name": "Apple Watch Ultra 2",
+    "price": 799.00,
+    "imageUrl": "https://www.wareable.com/wp-content/uploads/sites/6/2024/migration-5/7685-wearable-tech-news-apple-watch-ultra-2-review-image7-gmea3iockr-1024x576.jpg",
+    "description": "The Apple Watch Ultra 2 is built for adventurers and athletes. With a rugged titanium case, dual-frequency GPS, and up to 36 hours of battery life, it’s designed for extreme conditions. Features include advanced health tracking, diving support, and an always-on Retina display."
+  },
+  {
+    "id": 12,
+    "name": "Apple Watch Series 9",
+    "price": 399.00,
+    "imageUrl": "https://help.apple.com/assets/68962FCD6E10CFDD1A077969/68962FD702B42C0D8D06E6F7/en_US/d189cc00bb7aad3fbcc04a3040970ac1.png",
+    "description": "The Apple Watch Series 9 is powered by the new S9 SiP chip, making it faster and more responsive. It features a brighter display, advanced health tracking, crash detection, and new double-tap gesture control. Perfect for fitness, health monitoring, and staying connected."
+  },
+  {
+    "id": 13,
+    "name": "Apple Watch SE",
+    "price": 279.00,
+    "imageUrl": "https://m.media-amazon.com/images/I/41HjCZIcs8L.jpg",
+    "description": "The Apple Watch SE offers essential Apple Watch features at an affordable price. Track workouts, heart rate, and sleep, and enjoy safety features like Fall Detection and Emergency SOS. With its lightweight design, it’s perfect for first-time smartwatch users."
+  },
+  {
+    "id": 14,
+    "name": "AirPods Pro 2",
+    "price": 249.00,
+    "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/51MmXZltc6L.jpg",
+    "description": "The AirPods Pro 2 feature upgraded Active Noise Cancellation and Adaptive Transparency, delivering an immersive sound experience. With personalized spatial audio, long battery life, and improved fit, they’re perfect for music, calls, and workouts."
+  },
+  {
+    "id": 15,
+    "name": "AirPods Max",
+    "price": 549.00,
+    "imageUrl": "https://b2c-contenthub.com/wp-content/uploads/2024/05/AirPods-Max.jpg?quality=50&strip=all",
+    "description": "The AirPods Max deliver high-fidelity audio with Apple-designed drivers and computational audio. Featuring Active Noise Cancellation, Spatial Audio, and premium comfort, they set a new standard for over-ear headphones. Ideal for audiophiles and music lovers."
+  },
+  {
+    "id": 16,
+    "name": "AirPods 3rd Gen",
+    "price": 179.00,
+    "imageUrl": "https://www.soundguys.com/wp-content/uploads/2021/10/AirPods-3rd-Gen_4.jpg",
+    "description": "The AirPods (3rd Gen) come with spatial audio, adaptive EQ, and a redesigned fit. With sweat and water resistance, they’re great for workouts. The long battery life and seamless integration with Apple devices make them an excellent choice for everyday use."
+  },
+  {
+    "id": 17,
+    "name": "Apple TV 4K (3rd Gen)",
+    "price": 149.00,
+    "imageUrl": "https://t4.ftcdn.net/jpg/06/25/83/07/360_F_625830701_XbVP5Qm1uqBisl4PK0JhEey4YZJV7aDM.jpg",
+    "description": "The Apple TV 4K (3rd Gen) delivers stunning 4K HDR visuals with Dolby Vision and Atmos. Powered by the A15 Bionic chip, it provides smoother navigation and faster performance. With Siri Remote and seamless integration with smart home devices, it’s the best way to enjoy entertainment at home."
+  },
+  {
+    "id": 18,
+    "name": "HomePod 2nd Gen",
+    "price": 299.00,
+    "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61a2N6ARy0L.jpg",
+    "description": "The HomePod (2nd Gen) offers room-filling high-fidelity audio with advanced spatial awareness. With Siri built-in, it becomes your smart home hub while delivering deep bass and crystal-clear vocals. Works seamlessly with Apple Music and AirPlay 2."
+  },
+  {
+    "id": 19,
+    "name": "Magic Keyboard for iPad Pro",
+    "price": 349.00,
+    "imageUrl": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/magic-keyboard-pro-splitter-202405?wid=448&hei=400&fmt=png-alpha&.v=YTRXc0hNbkx4TjlCbDlpQ3BsWGQwbVJidEVVV1QxNEJtOVdzTmdrM1hHWVlRajNOcGg2eEhCdGxDY210a2RYYmcwYURURmY4SGZTamo4SDhjMUJmN2NIbHFkNmpXN1lQQ1pSMHBvZ1ZUKzBXZEdHNUFPR0hYUU12cjI0VlFzM1A",
+    "description": "The Magic Keyboard for iPad Pro features a floating cantilever design, backlit keys, and a built-in trackpad. It transforms your iPad into a laptop-like device, making typing and navigation effortless. Perfect for productivity and creative workflows."
+  },
+  {
+    "id": 20,
+    "name": "Apple Pencil (2nd Gen)",
+    "price": 129.00,
+    "imageUrl": "https://www.backmarket.com/cdn-cgi/image/format=auto,quality=75,width=260/https://d2e6ccujb3mkqf.cloudfront.net/0936d2dd-f61d-4323-a69e-ab7c4597924a-3_9d99e453-cfa8-438d-b6c8-cf8e8adebe57.jpg",
+    "description": "The Apple Pencil (2nd Gen) provides pixel-perfect precision and industry-leading low latency. It’s ideal for drawing, sketching, and note-taking. With magnetic attachment and wireless charging, it’s always ready to use. A must-have accessory for iPad Pro and iPad Air users."
+  }
+]

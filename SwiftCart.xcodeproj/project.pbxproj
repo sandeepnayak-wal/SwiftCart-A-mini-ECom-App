@@ -6,6 +6,40 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		25D1A915E0B2A85BB977AC63 /* Pods_SwiftCart.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 563D7C2E1DC773B111669DE6 /* Pods_SwiftCart.framework */; };
+		2C32B37C2E547D5500FCC771 /* SwiftCartTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C32B37A2E547D5500FCC771 /* SwiftCartTests.swift */; };
+		2C32B3802E547D5800FCC771 /* SwiftCartUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C32B37D2E547D5800FCC771 /* SwiftCartUITests.swift */; };
+		2C32B3812E547D5800FCC771 /* SwiftCartUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C32B37E2E547D5800FCC771 /* SwiftCartUITestsLaunchTests.swift */; };
+		2C829FB52E55ADB300ADC8CC /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 2C829FB42E55ADB300ADC8CC /* Kingfisher */; };
+		2C82A0322E56EFDC00ADC8CC /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2C82A01F2E56EFDC00ADC8CC /* LaunchScreen.storyboard */; };
+		2C82A0332E56EFDC00ADC8CC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 2C82A01A2E56EFDC00ADC8CC /* Assets.xcassets */; };
+		2C82A0342E56EFDC00ADC8CC /* Product.json in Resources */ = {isa = PBXBuildFile; fileRef = 2C82A0232E56EFDC00ADC8CC /* Product.json */; };
+		2C82A0352E56EFDC00ADC8CC /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 2C82A0222E56EFDC00ADC8CC /* Main.storyboard */; };
+		2C82A0362E56EFDC00ADC8CC /* SwiftCartTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A02B2E56EFDC00ADC8CC /* SwiftCartTabBarController.swift */; };
+		2C82A0372E56EFDC00ADC8CC /* ProductsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0142E56EFDC00ADC8CC /* ProductsModel.swift */; };
+		2C82A0382E56EFDC00ADC8CC /* SwiftCartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A02C2E56EFDC00ADC8CC /* SwiftCartViewController.swift */; };
+		2C82A03A2E56EFDC00ADC8CC /* SwiftCartHomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0292E56EFDC00ADC8CC /* SwiftCartHomeViewController.swift */; };
+		2C82A03B2E56EFDC00ADC8CC /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0202E56EFDC00ADC8CC /* LoginViewController.swift */; };
+		2C82A03D2E56EFDC00ADC8CC /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0192E56EFDC00ADC8CC /* AppDelegate.swift */; };
+		2C82A03E2E56EFDC00ADC8CC /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0272E56EFDC00ADC8CC /* SceneDelegate.swift */; };
+		2C82A03F2E56EFDC00ADC8CC /* SwiftCartProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A02A2E56EFDC00ADC8CC /* SwiftCartProfileViewController.swift */; };
+		2C82A0412E56EFDC00ADC8CC /* ProductService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0172E56EFDC00ADC8CC /* ProductService.swift */; };
+		2C82A0422E56EFDC00ADC8CC /* ThemeColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A02D2E56EFDC00ADC8CC /* ThemeColors.swift */; };
+		2C82A0432E56EFDC00ADC8CC /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A02E2E56EFDC00ADC8CC /* ViewController.swift */; };
+		2C82A0442E56EFDC00ADC8CC /* CartManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0162E56EFDC00ADC8CC /* CartManager.swift */; };
+		2C82A0452E56EFDC00ADC8CC /* ProductDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0252E56EFDC00ADC8CC /* ProductDetailViewController.swift */; };
+		2C82A0462E56EFDC00ADC8CC /* CreateAccountViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A01C2E56EFDC00ADC8CC /* CreateAccountViewController.swift */; };
+		2C82A0472E56EFDC00ADC8CC /* SwiftCart.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0282E56EFDC00ADC8CC /* SwiftCart.xcdatamodeld */; };
+		2C82A04F2E56F0AA00ADC8CC /* CartCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A04B2E56F0AA00ADC8CC /* CartCell.swift */; };
+		2C82A0502E56F0AA00ADC8CC /* ProductDetailsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A04C2E56F0AA00ADC8CC /* ProductDetailsCell.swift */; };
+		2C82A0512E56F0AA00ADC8CC /* productsCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A04D2E56F0AA00ADC8CC /* productsCollectionViewCell.swift */; };
+		2C82A0572E56F45300ADC8CC /* UserProfileHeaderCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0562E56F45300ADC8CC /* UserProfileHeaderCell.swift */; };
+		2C82A0592E56FB5900ADC8CC /* MenuItemListCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C82A0582E56FB5900ADC8CC /* MenuItemListCell.swift */; };
+		E96B9B9E8B3DCD1390E070FB /* Pods_SwiftCartTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E2E5C790C4B1C4E1FBCA4C3F /* Pods_SwiftCartTests.framework */; };
+		EF47BFA34043D991F8F18832 /* Pods_SwiftCart_SwiftCartUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8675C77976A2A32F88D758AD /* Pods_SwiftCart_SwiftCartUITests.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		2C32B3492E547C5A00FCC771 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,44 +61,52 @@
 		2C32B32F2E547C5800FCC771 /* SwiftCart.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftCart.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		2C32B3482E547C5A00FCC771 /* SwiftCartTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftCartTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		2C32B3522E547C5A00FCC771 /* SwiftCartUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftCartUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2C32B37A2E547D5500FCC771 /* SwiftCartTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftCartTests.swift; sourceTree = "<group>"; };
+		2C32B37D2E547D5800FCC771 /* SwiftCartUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftCartUITests.swift; sourceTree = "<group>"; };
+		2C32B37E2E547D5800FCC771 /* SwiftCartUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftCartUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		2C82A0142E56EFDC00ADC8CC /* ProductsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductsModel.swift; sourceTree = "<group>"; };
+		2C82A0162E56EFDC00ADC8CC /* CartManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartManager.swift; sourceTree = "<group>"; };
+		2C82A0172E56EFDC00ADC8CC /* ProductService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductService.swift; sourceTree = "<group>"; };
+		2C82A0192E56EFDC00ADC8CC /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		2C82A01A2E56EFDC00ADC8CC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2C82A01C2E56EFDC00ADC8CC /* CreateAccountViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CreateAccountViewController.swift; sourceTree = "<group>"; };
+		2C82A01D2E56EFDC00ADC8CC /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		2C82A01E2E56EFDC00ADC8CC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		2C82A0202E56EFDC00ADC8CC /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
+		2C82A0212E56EFDC00ADC8CC /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		2C82A0232E56EFDC00ADC8CC /* Product.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = Product.json; sourceTree = "<group>"; };
+		2C82A0252E56EFDC00ADC8CC /* ProductDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewController.swift; sourceTree = "<group>"; };
+		2C82A0272E56EFDC00ADC8CC /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		2C82A0292E56EFDC00ADC8CC /* SwiftCartHomeViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftCartHomeViewController.swift; sourceTree = "<group>"; };
+		2C82A02A2E56EFDC00ADC8CC /* SwiftCartProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftCartProfileViewController.swift; sourceTree = "<group>"; };
+		2C82A02B2E56EFDC00ADC8CC /* SwiftCartTabBarController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftCartTabBarController.swift; sourceTree = "<group>"; };
+		2C82A02C2E56EFDC00ADC8CC /* SwiftCartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwiftCartViewController.swift; sourceTree = "<group>"; };
+		2C82A02D2E56EFDC00ADC8CC /* ThemeColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeColors.swift; sourceTree = "<group>"; };
+		2C82A02E2E56EFDC00ADC8CC /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		2C82A0312E56EFDC00ADC8CC /* SwiftCart.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = SwiftCart.xcdatamodel; sourceTree = "<group>"; };
+		2C82A04B2E56F0AA00ADC8CC /* CartCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartCell.swift; sourceTree = "<group>"; };
+		2C82A04C2E56F0AA00ADC8CC /* ProductDetailsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailsCell.swift; sourceTree = "<group>"; };
+		2C82A04D2E56F0AA00ADC8CC /* productsCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = productsCollectionViewCell.swift; sourceTree = "<group>"; };
+		2C82A0562E56F45300ADC8CC /* UserProfileHeaderCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfileHeaderCell.swift; sourceTree = "<group>"; };
+		2C82A0582E56FB5900ADC8CC /* MenuItemListCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuItemListCell.swift; sourceTree = "<group>"; };
+		2F52105880B592C148F7C1D4 /* Pods-SwiftCartTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftCartTests.release.xcconfig"; path = "Target Support Files/Pods-SwiftCartTests/Pods-SwiftCartTests.release.xcconfig"; sourceTree = "<group>"; };
+		4895D6DDF6F4801550A88C06 /* Pods-SwiftCart.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftCart.debug.xcconfig"; path = "Target Support Files/Pods-SwiftCart/Pods-SwiftCart.debug.xcconfig"; sourceTree = "<group>"; };
+		563D7C2E1DC773B111669DE6 /* Pods_SwiftCart.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftCart.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5A08119E2B9A163DEC7A9078 /* Pods-SwiftCart-SwiftCartUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftCart-SwiftCartUITests.release.xcconfig"; path = "Target Support Files/Pods-SwiftCart-SwiftCartUITests/Pods-SwiftCart-SwiftCartUITests.release.xcconfig"; sourceTree = "<group>"; };
+		6201F3FE7CF8058E273DD943 /* Pods-SwiftCartTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftCartTests.debug.xcconfig"; path = "Target Support Files/Pods-SwiftCartTests/Pods-SwiftCartTests.debug.xcconfig"; sourceTree = "<group>"; };
+		8675C77976A2A32F88D758AD /* Pods_SwiftCart_SwiftCartUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftCart_SwiftCartUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7BB5F667E00D7E361AFC904 /* Pods-SwiftCart.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftCart.release.xcconfig"; path = "Target Support Files/Pods-SwiftCart/Pods-SwiftCart.release.xcconfig"; sourceTree = "<group>"; };
+		E2E5C790C4B1C4E1FBCA4C3F /* Pods_SwiftCartTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SwiftCartTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1CE9ECF0F38388F4687C816 /* Pods-SwiftCart-SwiftCartUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SwiftCart-SwiftCartUITests.debug.xcconfig"; path = "Target Support Files/Pods-SwiftCart-SwiftCartUITests/Pods-SwiftCart-SwiftCartUITests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		2C32B35A2E547C5A00FCC771 /* Exceptions for "SwiftCart" folder in "SwiftCart" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 2C32B32E2E547C5800FCC771 /* SwiftCart */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		2C32B3312E547C5800FCC771 /* SwiftCart */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				2C32B35A2E547C5A00FCC771 /* Exceptions for "SwiftCart" folder in "SwiftCart" target */,
-			);
-			path = SwiftCart;
-			sourceTree = "<group>";
-		};
-		2C32B34B2E547C5A00FCC771 /* SwiftCartTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SwiftCartTests;
-			sourceTree = "<group>";
-		};
-		2C32B3552E547C5A00FCC771 /* SwiftCartUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = SwiftCartUITests;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		2C32B32C2E547C5800FCC771 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2C829FB52E55ADB300ADC8CC /* Kingfisher in Frameworks */,
+				25D1A915E0B2A85BB977AC63 /* Pods_SwiftCart.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,6 +114,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E96B9B9E8B3DCD1390E070FB /* Pods_SwiftCartTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +122,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EF47BFA34043D991F8F18832 /* Pods_SwiftCart_SwiftCartUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,10 +132,12 @@
 		2C32B3262E547C5800FCC771 = {
 			isa = PBXGroup;
 			children = (
-				2C32B3312E547C5800FCC771 /* SwiftCart */,
-				2C32B34B2E547C5A00FCC771 /* SwiftCartTests */,
-				2C32B3552E547C5A00FCC771 /* SwiftCartUITests */,
+				2C82A02F2E56EFDC00ADC8CC /* SwiftCart */,
+				2C32B37B2E547D5500FCC771 /* SwiftCartTests */,
+				2C32B37F2E547D5800FCC771 /* SwiftCartUITests */,
 				2C32B3302E547C5800FCC771 /* Products */,
+				D6D0F6E8A88651C11BABCB03 /* Pods */,
+				905C53C3E313E62CEBE0673D /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -105,6 +151,126 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		2C32B37B2E547D5500FCC771 /* SwiftCartTests */ = {
+			isa = PBXGroup;
+			children = (
+				2C32B37A2E547D5500FCC771 /* SwiftCartTests.swift */,
+			);
+			path = SwiftCartTests;
+			sourceTree = "<group>";
+		};
+		2C32B37F2E547D5800FCC771 /* SwiftCartUITests */ = {
+			isa = PBXGroup;
+			children = (
+				2C32B37D2E547D5800FCC771 /* SwiftCartUITests.swift */,
+				2C32B37E2E547D5800FCC771 /* SwiftCartUITestsLaunchTests.swift */,
+			);
+			path = SwiftCartUITests;
+			sourceTree = "<group>";
+		};
+		2C82A0152E56EFDC00ADC8CC /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				2C82A0142E56EFDC00ADC8CC /* ProductsModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		2C82A0182E56EFDC00ADC8CC /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				2C82A0162E56EFDC00ADC8CC /* CartManager.swift */,
+				2C82A0172E56EFDC00ADC8CC /* ProductService.swift */,
+				2C82A02D2E56EFDC00ADC8CC /* ThemeColors.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		2C82A02F2E56EFDC00ADC8CC /* SwiftCart */ = {
+			isa = PBXGroup;
+			children = (
+				2C82A0552E56F14600ADC8CC /* Resources */,
+				2C82A0492E56F09000ADC8CC /* Views */,
+				2C82A0152E56EFDC00ADC8CC /* Models */,
+				2C82A0182E56EFDC00ADC8CC /* Services */,
+				2C82A0192E56EFDC00ADC8CC /* AppDelegate.swift */,
+				2C82A01D2E56EFDC00ADC8CC /* Info.plist */,
+				2C82A01F2E56EFDC00ADC8CC /* LaunchScreen.storyboard */,
+				2C82A0222E56EFDC00ADC8CC /* Main.storyboard */,
+				2C82A0272E56EFDC00ADC8CC /* SceneDelegate.swift */,
+				2C82A0282E56EFDC00ADC8CC /* SwiftCart.xcdatamodeld */,
+				2C82A02E2E56EFDC00ADC8CC /* ViewController.swift */,
+			);
+			path = SwiftCart;
+			sourceTree = "<group>";
+		};
+		2C82A0492E56F09000ADC8CC /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				2C82A0532E56F0CF00ADC8CC /* Controllers */,
+				2C82A04E2E56F0AA00ADC8CC /* Cells */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		2C82A04E2E56F0AA00ADC8CC /* Cells */ = {
+			isa = PBXGroup;
+			children = (
+				2C82A04B2E56F0AA00ADC8CC /* CartCell.swift */,
+				2C82A04C2E56F0AA00ADC8CC /* ProductDetailsCell.swift */,
+				2C82A04D2E56F0AA00ADC8CC /* productsCollectionViewCell.swift */,
+				2C82A0562E56F45300ADC8CC /* UserProfileHeaderCell.swift */,
+				2C82A0582E56FB5900ADC8CC /* MenuItemListCell.swift */,
+			);
+			path = Cells;
+			sourceTree = "<group>";
+		};
+		2C82A0532E56F0CF00ADC8CC /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				2C82A01C2E56EFDC00ADC8CC /* CreateAccountViewController.swift */,
+				2C82A0202E56EFDC00ADC8CC /* LoginViewController.swift */,
+				2C82A0252E56EFDC00ADC8CC /* ProductDetailViewController.swift */,
+				2C82A0292E56EFDC00ADC8CC /* SwiftCartHomeViewController.swift */,
+				2C82A02A2E56EFDC00ADC8CC /* SwiftCartProfileViewController.swift */,
+				2C82A02C2E56EFDC00ADC8CC /* SwiftCartViewController.swift */,
+				2C82A02B2E56EFDC00ADC8CC /* SwiftCartTabBarController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		2C82A0552E56F14600ADC8CC /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				2C82A01A2E56EFDC00ADC8CC /* Assets.xcassets */,
+				2C82A0232E56EFDC00ADC8CC /* Product.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		905C53C3E313E62CEBE0673D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				563D7C2E1DC773B111669DE6 /* Pods_SwiftCart.framework */,
+				8675C77976A2A32F88D758AD /* Pods_SwiftCart_SwiftCartUITests.framework */,
+				E2E5C790C4B1C4E1FBCA4C3F /* Pods_SwiftCartTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D6D0F6E8A88651C11BABCB03 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				4895D6DDF6F4801550A88C06 /* Pods-SwiftCart.debug.xcconfig */,
+				B7BB5F667E00D7E361AFC904 /* Pods-SwiftCart.release.xcconfig */,
+				F1CE9ECF0F38388F4687C816 /* Pods-SwiftCart-SwiftCartUITests.debug.xcconfig */,
+				5A08119E2B9A163DEC7A9078 /* Pods-SwiftCart-SwiftCartUITests.release.xcconfig */,
+				6201F3FE7CF8058E273DD943 /* Pods-SwiftCartTests.debug.xcconfig */,
+				2F52105880B592C148F7C1D4 /* Pods-SwiftCartTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -112,6 +278,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2C32B35B2E547C5A00FCC771 /* Build configuration list for PBXNativeTarget "SwiftCart" */;
 			buildPhases = (
+				5412E6AD50401E084FBEEC28 /* [CP] Check Pods Manifest.lock */,
 				2C32B32B2E547C5800FCC771 /* Sources */,
 				2C32B32C2E547C5800FCC771 /* Frameworks */,
 				2C32B32D2E547C5800FCC771 /* Resources */,
@@ -120,12 +287,7 @@
 			);
 			dependencies = (
 			);
-			fileSystemSynchronizedGroups = (
-				2C32B3312E547C5800FCC771 /* SwiftCart */,
-			);
 			name = SwiftCart;
-			packageProductDependencies = (
-			);
 			productName = SwiftCart;
 			productReference = 2C32B32F2E547C5800FCC771 /* SwiftCart.app */;
 			productType = "com.apple.product-type.application";
@@ -134,6 +296,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2C32B3602E547C5A00FCC771 /* Build configuration list for PBXNativeTarget "SwiftCartTests" */;
 			buildPhases = (
+				87C3E5515286FC2EFE1110CF /* [CP] Check Pods Manifest.lock */,
 				2C32B3442E547C5A00FCC771 /* Sources */,
 				2C32B3452E547C5A00FCC771 /* Frameworks */,
 				2C32B3462E547C5A00FCC771 /* Resources */,
@@ -143,12 +306,7 @@
 			dependencies = (
 				2C32B34A2E547C5A00FCC771 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				2C32B34B2E547C5A00FCC771 /* SwiftCartTests */,
-			);
 			name = SwiftCartTests;
-			packageProductDependencies = (
-			);
 			productName = SwiftCartTests;
 			productReference = 2C32B3482E547C5A00FCC771 /* SwiftCartTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -157,6 +315,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2C32B3632E547C5A00FCC771 /* Build configuration list for PBXNativeTarget "SwiftCartUITests" */;
 			buildPhases = (
+				744EDFA26D4D4D3B2B52441A /* [CP] Check Pods Manifest.lock */,
 				2C32B34E2E547C5A00FCC771 /* Sources */,
 				2C32B34F2E547C5A00FCC771 /* Frameworks */,
 				2C32B3502E547C5A00FCC771 /* Resources */,
@@ -166,12 +325,7 @@
 			dependencies = (
 				2C32B3542E547C5A00FCC771 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				2C32B3552E547C5A00FCC771 /* SwiftCartUITests */,
-			);
 			name = SwiftCartUITests;
-			packageProductDependencies = (
-			);
 			productName = SwiftCartUITests;
 			productReference = 2C32B3522E547C5A00FCC771 /* SwiftCartUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -208,6 +362,9 @@
 			);
 			mainGroup = 2C32B3262E547C5800FCC771;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2C829FB32E55ADB300ADC8CC /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2C32B3302E547C5800FCC771 /* Products */;
 			projectDirPath = "";
@@ -225,6 +382,10 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2C82A0322E56EFDC00ADC8CC /* LaunchScreen.storyboard in Resources */,
+				2C82A0332E56EFDC00ADC8CC /* Assets.xcassets in Resources */,
+				2C82A0342E56EFDC00ADC8CC /* Product.json in Resources */,
+				2C82A0352E56EFDC00ADC8CC /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -244,11 +405,100 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		5412E6AD50401E084FBEEC28 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SwiftCart-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		744EDFA26D4D4D3B2B52441A /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SwiftCart-SwiftCartUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		87C3E5515286FC2EFE1110CF /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-SwiftCartTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		2C32B32B2E547C5800FCC771 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2C82A0362E56EFDC00ADC8CC /* SwiftCartTabBarController.swift in Sources */,
+				2C82A0372E56EFDC00ADC8CC /* ProductsModel.swift in Sources */,
+				2C82A0572E56F45300ADC8CC /* UserProfileHeaderCell.swift in Sources */,
+				2C82A0382E56EFDC00ADC8CC /* SwiftCartViewController.swift in Sources */,
+				2C82A03A2E56EFDC00ADC8CC /* SwiftCartHomeViewController.swift in Sources */,
+				2C82A0472E56EFDC00ADC8CC /* SwiftCart.xcdatamodeld in Sources */,
+				2C82A03B2E56EFDC00ADC8CC /* LoginViewController.swift in Sources */,
+				2C82A03D2E56EFDC00ADC8CC /* AppDelegate.swift in Sources */,
+				2C82A03E2E56EFDC00ADC8CC /* SceneDelegate.swift in Sources */,
+				2C82A03F2E56EFDC00ADC8CC /* SwiftCartProfileViewController.swift in Sources */,
+				2C82A04F2E56F0AA00ADC8CC /* CartCell.swift in Sources */,
+				2C82A0502E56F0AA00ADC8CC /* ProductDetailsCell.swift in Sources */,
+				2C82A0512E56F0AA00ADC8CC /* productsCollectionViewCell.swift in Sources */,
+				2C82A0412E56EFDC00ADC8CC /* ProductService.swift in Sources */,
+				2C82A0422E56EFDC00ADC8CC /* ThemeColors.swift in Sources */,
+				2C82A0432E56EFDC00ADC8CC /* ViewController.swift in Sources */,
+				2C82A0442E56EFDC00ADC8CC /* CartManager.swift in Sources */,
+				2C82A0592E56FB5900ADC8CC /* MenuItemListCell.swift in Sources */,
+				2C82A0452E56EFDC00ADC8CC /* ProductDetailViewController.swift in Sources */,
+				2C82A0462E56EFDC00ADC8CC /* CreateAccountViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -256,6 +506,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2C32B37C2E547D5500FCC771 /* SwiftCartTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -263,6 +514,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2C32B3802E547D5800FCC771 /* SwiftCartUITests.swift in Sources */,
+				2C32B3812E547D5800FCC771 /* SwiftCartUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -281,9 +534,29 @@
 		};
 /* End PBXTargetDependency section */
 
+/* Begin PBXVariantGroup section */
+		2C82A01F2E56EFDC00ADC8CC /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2C82A01E2E56EFDC00ADC8CC /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		2C82A0222E56EFDC00ADC8CC /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				2C82A0212E56EFDC00ADC8CC /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
 /* Begin XCBuildConfiguration section */
 		2C32B35C2E547C5A00FCC771 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4895D6DDF6F4801550A88C06 /* Pods-SwiftCart.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -311,6 +584,7 @@
 		};
 		2C32B35D2E547C5A00FCC771 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B7BB5F667E00D7E361AFC904 /* Pods-SwiftCart.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -457,6 +731,7 @@
 		};
 		2C32B3612E547C5A00FCC771 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6201F3FE7CF8058E273DD943 /* Pods-SwiftCartTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -475,6 +750,7 @@
 		};
 		2C32B3622E547C5A00FCC771 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2F52105880B592C148F7C1D4 /* Pods-SwiftCartTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -493,6 +769,7 @@
 		};
 		2C32B3642E547C5A00FCC771 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = F1CE9ECF0F38388F4687C816 /* Pods-SwiftCart-SwiftCartUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -509,6 +786,7 @@
 		};
 		2C32B3652E547C5A00FCC771 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5A08119E2B9A163DEC7A9078 /* Pods-SwiftCart-SwiftCartUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -563,6 +841,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		2C829FB32E55ADB300ADC8CC /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2C829FB42E55ADB300ADC8CC /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 2C829FB32E55ADB300ADC8CC /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+/* Begin XCVersionGroup section */
+		2C82A0282E56EFDC00ADC8CC /* SwiftCart.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				2C82A0312E56EFDC00ADC8CC /* SwiftCart.xcdatamodel */,
+			);
+			currentVersion = 2C82A0312E56EFDC00ADC8CC /* SwiftCart.xcdatamodel */;
+			path = SwiftCart.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 2C32B3272E547C5800FCC771 /* Project object */;
 }
